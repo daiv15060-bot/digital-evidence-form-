@@ -149,10 +149,11 @@ input:focus,textarea:focus,select:focus{border-color:var(--blue);box-shadow:0 0 
 <section class="card"><h2>הערות</h2><div class="grid"><div class="field wide"><label>הערות</label><textarea data-key="notes"></textarea></div></div></section>
 <section class="card"><h2>4. פרטי המקום וההקלטה</h2><div class="grid">
 <div class="field"><label>שם המקום בו מוקמה המצלמה</label><input data-key="site_name"></div><div class="field"><label>כתובת</label><input data-key="address"></div>
-<div class="field"><label>לפי זמן המערכת (הסרט המצולם) הועתק מתאריך ושעה</label><div class="picker-field"><span class="picker-display" data-display="record_from">בחירת תאריך ושעה</span><input data-key="record_from" type="datetime-local" lang="he-IL" aria-label="לפי זמן המערכת (הסרט המצולם) הועתק מתאריך ושעה"></div></div><div class="field"><label>לפי זמן המערכת (הסרט המצולם) הועתק עד תאריך ושעה</label><div class="picker-field"><span class="picker-display" data-display="record_to">בחירת תאריך ושעה</span><input data-key="record_to" type="datetime-local" lang="he-IL" aria-label="לפי זמן המערכת (הסרט המצולם) הועתק עד תאריך ושעה"></div></div>
-<div class="field"><label>תאריך וזמן מחשב (כמו שמופיע על מסך המערכת)</label><div class="picker-field"><span class="picker-display" data-display="computer_datetime">בחירת תאריך ושעה</span><input data-key="computer_datetime" type="datetime-local" lang="he-IL" aria-label="תאריך וזמן מחשב (כמו שמופיע על מסך המערכת)"></div></div><div class="field"><label>תאריך וזמן אמת</label><div class="picker-field"><span class="picker-display" data-display="actual_datetime">בחירת תאריך ושעה</span><input data-key="actual_datetime" type="datetime-local" lang="he-IL" aria-label="תאריך וזמן אמת"></div></div><div class="field"><label>הפרש/פיגור הזמנים</label><textarea data-key="time_difference" rows="2" readonly aria-label="הפרש או פיגור הזמנים מחושב אוטומטית" style="width:100%;min-height:65px;resize:vertical;background:#f2f7fb;color:#163954;font-weight:600"></textarea></div>
+<div class="field"><label>לפי זמן המערכת (הסרט המצולם) הועתק מתאריך ושעה</label><div class="picker-field"><span class="picker-display" data-display="record_from">בחירת תאריך ושעה</span><input data-key="record_from" type="datetime-local" step="60" lang="he-IL" aria-label="לפי זמן המערכת (הסרט המצולם) הועתק מתאריך ושעה"></div></div><div class="field"><label>לפי זמן המערכת (הסרט המצולם) הועתק עד תאריך ושעה</label><div class="picker-field"><span class="picker-display" data-display="record_to">בחירת תאריך ושעה</span><input data-key="record_to" type="datetime-local" step="60" lang="he-IL" aria-label="לפי זמן המערכת (הסרט המצולם) הועתק עד תאריך ושעה"></div></div>
+<div class="field"><label>תאריך וזמן מחשב (כמו שמופיע על מסך המערכת)</label><div class="picker-field"><span class="picker-display" data-display="computer_datetime">בחירת תאריך ושעה</span><input data-key="computer_datetime" type="datetime-local" step="60" lang="he-IL" aria-label="תאריך וזמן מחשב (כמו שמופיע על מסך המערכת)"></div></div><div class="field"><label>תאריך וזמן אמת</label><div class="picker-field"><span class="picker-display" data-display="actual_datetime">בחירת תאריך ושעה</span><input data-key="actual_datetime" type="datetime-local" step="60" lang="he-IL" aria-label="תאריך וזמן אמת"></div></div><div class="field"><label>הפרש/פיגור הזמנים</label><textarea data-key="time_difference" rows="2" readonly aria-label="הפרש או פיגור הזמנים מחושב אוטומטית" style="width:100%;min-height:65px;resize:vertical;background:#f2f7fb;color:#163954;font-weight:600"></textarea></div>
 <div class="field wide"><label>מיקום המצלמה ותיאור האזור המצולם</label><textarea data-key="camera_location"></textarea></div><div class="field"><label>מספר המצלמה</label><input data-key="camera_number"></div>
 </div></section>
+<section class="card"><h2>טווח ההעתקה הנדרש</h2><div class="grid"><div class="field"><label for="range0">מתאריך ושעה לפי זמן אמת</label><div class="picker-field"><span class="picker-display" data-display="range0">בחירת תאריך ושעה</span><input id="range0" data-key="range0" type="datetime-local" step="60" lang="he-IL"></div></div><div class="field"><label for="range1">עד תאריך ושעה לפי זמן אמת</label><div class="picker-field"><span class="picker-display" data-display="range1">בחירת תאריך ושעה</span><input id="range1" data-key="range1" type="datetime-local" step="60" lang="he-IL"></div></div><div class="field"><label for="range2">תחילת ההעתקה לפי שעון המצלמה</label><input id="range2" data-key="range2" readonly dir="ltr" style="background:#ecfdf3;border:2px solid #198754;color:#14532d;font-weight:bold;text-align:center"></div><div class="field"><label for="range3">סיום ההעתקה לפי שעון המצלמה</label><input id="range3" data-key="range3" readonly dir="ltr" style="background:#ecfdf3;border:2px solid #198754;color:#14532d;font-weight:bold;text-align:center"></div></div><p id="rangeMsg" role="alert" style="color:#a11"></p><small>החישוב מניח שהפרש השעונים נשאר קבוע לאורך התקופה.</small></section>
 <section class="card"><h2>5. אמצעי האחסון</h2><div class="grid">
 <div class="field"><label>המדיה המגנטית שבה נשמרה הראיה</label><input data-key="media_type"></div><div class="field wide"><label>פרטי התיקיה/שמות הקבצים שהועתקו</label><textarea data-key="filenames"></textarea></div>
 </div></section>
@@ -169,16 +170,28 @@ const inputs=[...document.querySelectorAll('[data-key]')];let saveTimer;
 function setStatus(t){document.getElementById('status').textContent=t}
 function values(){const o={};inputs.forEach(x=>o[x.dataset.key]=x.value);return o}
 const monthsHe=['ינואר','פברואר','מרץ','אפריל','מאי','יוני','יולי','אוגוסט','ספטמבר','אוקטובר','נובמבר','דצמבר'];
-function displayDateTime(input){const v=input.value;if(!v)return input.type==='time'?'בחירת שעה':input.type==='date'?'בחירת תאריך':'בחירת תאריך ושעה';if(input.type==='time')return v;const m=/^(\d{4})-(\d\d)-(\d\d)(?:T(\d\d:\d\d))?$/.exec(v);if(!m)return v;return `${Number(m[3])} ב${monthsHe[Number(m[2])-1]} ${m[1]}${m[4]?`, ${m[4]}`:''}`}
+function displayDateTime(input){const v=input.type==='datetime-local'?input.value.slice(0,16):input.value;if(!v)return input.type==='time'?'בחירת שעה':input.type==='date'?'בחירת תאריך':'בחירת תאריך ושעה';if(input.type==='time')return v;const m=/^(\d{4})-(\d\d)-(\d\d)(?:T(\d\d:\d\d))?$/.exec(v);if(!m)return v;return `${Number(m[3])} ב${monthsHe[Number(m[2])-1]} ${m[1]}${m[4]?`, ${m[4]}`:''}`}
 function refreshDateDisplays(){document.querySelectorAll('.picker-field input[data-key]').forEach(x=>{const out=document.querySelector(`[data-display="${x.dataset.key}"]`);if(out)out.textContent=displayDateTime(x)})}
+function calculateRange(){
+ const [start,end,from,to,msg]=['range0','range1','range2','range3','rangeMsg'].map(id=>document.getElementById(id));
+ from.value=to.value=msg.textContent='';
+ const stamp=x=>Date.parse(x.value.slice(0,16)+':00Z');
+ const a=stamp(start),b=stamp(end);
+ if(b<a){msg.textContent='מועד הסיום קודם למועד ההתחלה. יש לתקן את הטווח.';return;}
+ const delta=stamp(document.querySelector('[data-key="computer_datetime"]'))-stamp(document.querySelector('[data-key="actual_datetime"]'));
+ if(!Number.isFinite(a+b+delta))return;
+ function format(ms){const t=new Date(ms).toISOString();return t.slice(0,10).split('-').reverse().join('/')+' '+t.slice(11,16)}
+ from.value=format(a+delta);to.value=format(b+delta);
+}
 function calculateCameraTimeDifference(){
+ calculateRange();
  const camera=document.querySelector('[data-key="computer_datetime"]');
  const actual=document.querySelector('[data-key="actual_datetime"]');
  const result=document.querySelector('[data-key="time_difference"]');
  if(!camera||!actual||!result)return;
  if(!camera.value||!actual.value){result.value='';return;}
- const cameraMs=new Date(camera.value).getTime();
- const actualMs=new Date(actual.value).getTime();
+ const cameraMs=Date.parse(camera.value.slice(0,16)+':00Z');
+ const actualMs=Date.parse(actual.value.slice(0,16)+':00Z');
  if(!Number.isFinite(cameraMs)||!Number.isFinite(actualMs)){result.value='';return;}
  const minutes=Math.round(Math.abs(cameraMs-actualMs)/60000);
  if(minutes===0){result.value='אין הפרש זמנים בין זמן המצלמה לזמן האמת.';return;}
@@ -196,7 +209,7 @@ function saveDraft(show=false){}
 function scheduleSave(){}
 function restore(){}
 inputs.forEach(x=>{x.addEventListener('input',()=>{refreshDateDisplays();calculateCameraTimeDifference();scheduleSave()});x.addEventListener('change',()=>{refreshDateDisplays();calculateCameraTimeDifference();scheduleSave()})});
-function resetFields(){
+function resetFields(){document.getElementById('rangeMsg').textContent='';
   inputs.forEach(x=>{x.value='';x.defaultValue='';x.removeAttribute('value');});
   document.querySelectorAll('.picker-field input').forEach(x=>{x.value='';x.defaultValue='';});
   refreshDateDisplays();
@@ -360,9 +373,9 @@ function pdfBlobFromJpeg(dataUrl, width, height) {
 async function renderPdfPage() {
   const W=1240,H=1754,margin=57,inner=W-2*margin;
   const canvas=document.createElement('canvas');
-  canvas.width=W;canvas.height=H;
+  canvas.width=W;canvas.height=H*3;
   const ctx=canvas.getContext('2d',{alpha:false});
-  ctx.fillStyle='#fff';ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#fff';ctx.fillRect(0,0,W,H*3);
   ctx.textBaseline='top';ctx.direction='rtl';
   let y=30;
   function font(size,bold=false){ctx.font=(bold?'bold ':'')+size+'px Arial, sans-serif';}
@@ -440,18 +453,20 @@ async function renderPdfPage() {
     y+=11;
   }
   // Always fit the completed form on a single A4 page, including both signatures.
-  if(y>H-45) {
+  {
     const output=document.createElement('canvas');
     output.width=W;output.height=H;
     const oc=output.getContext('2d',{alpha:false});
     oc.fillStyle='white';oc.fillRect(0,0,W,H);
-    const scale=(H-65)/(y+15);
-    oc.drawImage(canvas,0,0,W,Math.min(H,y+15), (W-W*scale)/2,15,W*scale,Math.min(H,y+15)*scale);
+    const scale=Math.min(1,(H-65)/(y+15));
+    oc.drawImage(canvas,0,0,W,y+15, (W-W*scale)/2,15,W*scale,(y+15)*scale);
     return output;
   }
-  return canvas;
 }
 async function createPrintFile() {
+ calculateCameraTimeDifference();
+ const error=document.getElementById('rangeMsg').textContent;
+ if(error){alert(error);return;}
   const btn=document.querySelector('.actions button.primary');
   const original=btn?.textContent;
   try {
